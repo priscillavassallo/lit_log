@@ -1,6 +1,6 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** 30/11/2026 05:50
+**Última atualização:** 07/12/2026 05:52
 
 ---
 
@@ -15,7 +15,7 @@
 | Gustavo Lima                      |        16 |       260 |       124 |          6 |             15 |               2 |
 | Joyce Christina de Paiva Carvalho |         1 |         0 |         1 |          1 |              0 |               0 |
 | Priscilla Vassallo                |        32 |       278 |       248 |          4 |             29 |               1 |
-| github-actions[bot]               |       191 |      1290 |      1212 |          3 |            191 |               1 |
+| github-actions[bot]               |       192 |      1294 |      1216 |          3 |            192 |               1 |
 | github-classroom[bot]             |         2 |      1548 |         0 |         19 |              2 |               3 |
 | iago oliveira garcia              |         3 |       368 |       174 |         17 |              0 |               0 |
 | iagofalquer                       |         9 |        93 |       117 |          2 |              8 |               1 |
@@ -26,13 +26,13 @@
 
 ## 📅 Contribuições Semanais (Todo o Semestre)
 
+**2026-11-23**: github-actions[bot]: 1
+
 **2026-11-16**: github-actions[bot]: 1
 
 **2026-11-09**: Filipe Mesquita: 1, github-actions[bot]: 2
 
 **2026-06-29**: Joyce Christina de Paiva Carvalho: 1
-
-**2026-06-15**: Carlos Eduardo Ribeiro da Silva: 5, Gabriel Clemente Ribeiro: 10, Priscilla Vassallo: 7, github-actions[bot]: 14, iagofalquer: 1, priscillavassallo: 3
 
 
 
